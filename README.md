@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [Nutlope/hallmark](https://github.com/Nutlope/hallmark) by Together AI, kept for website and landing-page work. Hallmark is a design skill for Claude Code, Codex, Cursor and OpenCode that builds web pages that don't look AI-generated. It offers three of its 50 themes that fit your brief (or designs a custom one), builds the page around what the visitor came to do (book, buy, subscribe), uses your real screenshots or openly licensed photos, and then checks the page in a real browser at eight screen widths, catching common "AI-made" design habits as well as contrast and mobile problems. `/hallmark redesign <path>` rebuilds an existing page while keeping its content and links, and `/hallmark audit <path>` only reports problems. Install with `npx skills add nutlope/hallmark -g` (Node 18+); the browser checks also need Chrome and `npm i -g puppeteer-core`. MIT licence; see [usehallmark.com](https://www.usehallmark.com).
+
+---
+
 # Hallmark
 
 **A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated.**
